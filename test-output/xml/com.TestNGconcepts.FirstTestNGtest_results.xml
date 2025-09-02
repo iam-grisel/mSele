@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Test"
+           tests="2"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="4.290">
+    <properties></properties>
+
+
+
+            <testcase
+                name="LaunchSwagLabsAndPrintTitleTest"
+                time="1.974"
+                classname="com.TestNGconcepts.FirstTestNGtest">
+            </testcase>
+            <testcase
+                name="LaunchGoogleAndPrintTitleTest"
+                time="2.316"
+                classname="com.TestNGconcepts.FirstTestNGtest">
+            </testcase>
+</testsuite>

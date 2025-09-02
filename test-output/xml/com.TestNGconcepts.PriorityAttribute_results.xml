@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Test"
+           tests="3"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="0.004">
+    <properties></properties>
+
+
+
+            <testcase
+                name="testAA"
+                time="0.002"
+                classname="com.TestNGconcepts.PriorityAttribute">
+            </testcase>
+            <testcase
+                name="testBB"
+                time="0.002"
+                classname="com.TestNGconcepts.PriorityAttribute">
+            </testcase>
+            <testcase
+                name="testCC"
+                time="0.000"
+                classname="com.TestNGconcepts.PriorityAttribute">
+            </testcase>
+</testsuite>

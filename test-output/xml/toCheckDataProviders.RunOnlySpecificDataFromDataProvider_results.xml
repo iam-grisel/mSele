@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Default test"
+           tests="2"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="0.017">
+    <properties></properties>
+
+
+
+            <testcase
+                name="test1"
+                time="0.003"
+                classname="toCheckDataProviders.RunOnlySpecificDataFromDataProvider">
+            </testcase>
+            <testcase
+                name="test1"
+                time="0.014"
+                classname="toCheckDataProviders.RunOnlySpecificDataFromDataProvider">
+            </testcase>
+</testsuite>

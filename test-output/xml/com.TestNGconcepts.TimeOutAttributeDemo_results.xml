@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Test"
+           tests="2"
+           failures="2"
+           errors="0"
+           skipped="0"
+           time="2.039">
+    <properties></properties>
+
+            <testcase
+                name="googleRunTest"
+                time="1.024"
+                classname="com.TestNGconcepts.TimeOutAttributeDemo">
+
+            <failure type="org.testng.internal.thread.ThreadTimeoutException" message="Method com.TestNGconcepts.TimeOutAttributeDemo.googleRunTest() didn&apos;t finish within the time-out 1000">
+                <![CDATA[org.testng.internal.thread.ThreadTimeoutException: Method com.TestNGconcepts.TimeOutAttributeDemo.googleRunTest() didn't finish within the time-out 1000
+                java.base/jdk.internal.misc.Unsafe.park(Native Method)java.base/java.util.concurrent.locks.LockSupport.park(LockSupport.java:221)java.base/java.util.concurrent.CompletableFuture$Signaller.block(CompletableFuture.java:1864)java.base/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3780)java.base/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3725)java.base/java.util.concurrent.CompletableFuture.waitingGet(CompletableFuture.java:1898)java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2072)org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute(JdkHttpClient.java:416)org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:89)org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:75)org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:61)org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:187)org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)org.openqa.selenium.remote.RemoteWebDriver.startSession(RemoteWebDriver.java:244)org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:173)org.openqa.selenium.chromium.ChromiumDriver.<init>(ChromiumDriver.java:110)org.openqa.selenium.chrome.ChromeDriver.<init>(ChromeDriver.java:88)org.openqa.selenium.chrome.ChromeDriver.<init>(ChromeDriver.java:83)org.openqa.selenium.chrome.ChromeDriver.<init>(ChromeDriver.java:51)com.TestNGconcepts.TimeOutAttributeDemo.googleRunTest(TimeOutAttributeDemo.java:11)java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)java.base/java.lang.reflect.Method.invoke(Method.java:580)org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:11)java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </failure>
+    </testcase>
+            <testcase
+                name="swagLabsRunTest"
+                time="1.015"
+                classname="com.TestNGconcepts.TimeOutAttributeDemo">
+
+            <failure type="org.testng.internal.thread.ThreadTimeoutException" message="Method com.TestNGconcepts.TimeOutAttributeDemo.swagLabsRunTest() didn&apos;t finish within the time-out 1000">
+                <![CDATA[org.testng.internal.thread.ThreadTimeoutException: Method com.TestNGconcepts.TimeOutAttributeDemo.swagLabsRunTest() didn't finish within the time-out 1000
+                java.base/jdk.internal.misc.Unsafe.park(Native Method)java.base/java.util.concurrent.locks.LockSupport.park(LockSupport.java:221)java.base/java.util.concurrent.CompletableFuture$Signaller.block(CompletableFuture.java:1864)java.base/java.util.concurrent.ForkJoinPool.unmanagedBlock(ForkJoinPool.java:3780)java.base/java.util.concurrent.ForkJoinPool.managedBlock(ForkJoinPool.java:3725)java.base/java.util.concurrent.CompletableFuture.waitingGet(CompletableFuture.java:1898)java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2072)org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute(JdkHttpClient.java:416)org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:89)org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:75)org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:61)org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:187)org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)org.openqa.selenium.remote.RemoteWebDriver.startSession(RemoteWebDriver.java:244)org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:173)org.openqa.selenium.chromium.ChromiumDriver.<init>(ChromiumDriver.java:110)org.openqa.selenium.chrome.ChromeDriver.<init>(ChromeDriver.java:88)org.openqa.selenium.chrome.ChromeDriver.<init>(ChromeDriver.java:83)org.openqa.selenium.chrome.ChromeDriver.<init>(ChromeDriver.java:51)com.TestNGconcepts.TimeOutAttributeDemo.swagLabsRunTest(TimeOutAttributeDemo.java:17)java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)java.base/java.lang.reflect.Method.invoke(Method.java:580)org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:11)java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </failure>
+    </testcase>
+
+
+</testsuite>

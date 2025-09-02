@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Default test"
+           tests="3"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="26.159">
+    <properties></properties>
+
+
+
+            <testcase
+                name="loginProcess"
+                time="9.470"
+                classname="toCheckDataProviders.LoginSwagLabs">
+            </testcase>
+            <testcase
+                name="loginProcess"
+                time="8.345"
+                classname="toCheckDataProviders.LoginSwagLabs">
+            </testcase>
+            <testcase
+                name="loginProcess"
+                time="8.344"
+                classname="toCheckDataProviders.LoginSwagLabs">
+            </testcase>
+</testsuite>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Test"
+           tests="2"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="0.005">
+    <properties></properties>
+
+
+
+            <testcase
+                name="test3"
+                time="0.003"
+                classname="com.TestNGpreserve.Class3">
+            </testcase>
+            <testcase
+                name="test"
+                time="0.002"
+                classname="com.TestNGpreserve.Class3">
+            </testcase>
+</testsuite>

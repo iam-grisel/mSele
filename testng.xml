@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="com.TestNGconcepts.HardAssertions"/>
+      <class name="com.TestNGconcepts.SampleTest"/>
+      <class name="com.TestNGconcepts.FirstTestNGtest"/>
+      <class name="com.TestNGconcepts.InvocationCountAttribute"/>
+      <class name="com.TestNGconcepts.TestNGreports"/>
+      <class name="com.TestNGconcepts.PriorityAttribute"/>
+      <class name="com.TestNGconcepts.DescriptionAttribute"/>
+      <class name="com.TestNGconcepts.RunFailedTestsUsingTestNG"/>
+      <class name="com.TestNGconcepts.SoftAssertions"/>
+      <class name="testNGenabled.DemoTest2"/>
+      <class name="testNGenabled.DemoTest1"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

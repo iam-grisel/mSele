@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Test"
+           tests="4"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="0.008">
+    <properties></properties>
+
+
+
+            <testcase
+                name="login3"
+                time="0.003"
+                classname="testNGenabled.DemoTest1">
+            </testcase>
+            <testcase
+                name="login2"
+                time="0.002"
+                classname="testNGenabled.DemoTest1">
+            </testcase>
+            <testcase
+                name="login1"
+                time="0.001"
+                classname="testNGenabled.DemoTest1">
+            </testcase>
+            <testcase
+                name="login4"
+                time="0.002"
+                classname="testNGenabled.DemoTest1">
+            </testcase>
+</testsuite>

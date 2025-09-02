@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-06-29T16:24:50 IST" name="Default suite" finished-at="2025-06-29T16:24:50 IST" duration-ms="99">
+    <groups>
+    </groups>
+    <test started-at="2025-06-29T16:24:50 IST" name="Default test" finished-at="2025-06-29T16:24:50 IST" duration-ms="99">
+      <class name="com.TestDryRun.TestDryRun">
+        <test-method is-config="true" signature="beforeTest1()[pri:0, instance:com.TestDryRun.TestDryRun@510f3d34]" started-at="2025-06-29T16:24:50 IST" name="beforeTest1" finished-at="2025-06-29T16:24:50 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest1 -->
+        <test-method signature="test1()[pri:0, instance:com.TestDryRun.TestDryRun@510f3d34]" started-at="2025-06-29T16:24:50 IST" name="test1" finished-at="2025-06-29T16:24:50 IST" duration-ms="14" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test1 -->
+        <test-method is-config="true" signature="afterMethod1()[pri:0, instance:com.TestDryRun.TestDryRun@510f3d34]" started-at="2025-06-29T16:24:50 IST" name="afterMethod1" finished-at="2025-06-29T16:24:50 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod1 -->
+        <test-method signature="test2()[pri:0, instance:com.TestDryRun.TestDryRun@510f3d34]" started-at="2025-06-29T16:24:50 IST" name="test2" finished-at="2025-06-29T16:24:50 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test2 -->
+        <test-method is-config="true" signature="afterMethod1()[pri:0, instance:com.TestDryRun.TestDryRun@510f3d34]" started-at="2025-06-29T16:24:50 IST" name="afterMethod1" finished-at="2025-06-29T16:24:50 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod1 -->
+      </class> <!-- com.TestDryRun.TestDryRun -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

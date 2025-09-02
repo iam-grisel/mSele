@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Default test"
+           tests="2"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="0.091">
+    <properties></properties>
+
+
+
+            <testcase
+                name="displayLoginButton"
+                time="0.055"
+                classname="com.TestNGconcepts.TestNGreports">
+            </testcase>
+            <testcase
+                name="titleTest"
+                time="0.036"
+                classname="com.TestNGconcepts.TestNGreports">
+            </testcase>
+</testsuite>

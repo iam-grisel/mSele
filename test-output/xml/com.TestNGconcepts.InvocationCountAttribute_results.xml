@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Test"
+           tests="5"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="0.017">
+    <properties></properties>
+
+
+
+            <testcase
+                name="testAA"
+                time="0.003"
+                classname="com.TestNGconcepts.InvocationCountAttribute">
+            </testcase>
+            <testcase
+                name="testAA"
+                time="0.004"
+                classname="com.TestNGconcepts.InvocationCountAttribute">
+            </testcase>
+            <testcase
+                name="testAA"
+                time="0.003"
+                classname="com.TestNGconcepts.InvocationCountAttribute">
+            </testcase>
+            <testcase
+                name="testAA"
+                time="0.004"
+                classname="com.TestNGconcepts.InvocationCountAttribute">
+            </testcase>
+            <testcase
+                name="testAA"
+                time="0.003"
+                classname="com.TestNGconcepts.InvocationCountAttribute">
+            </testcase>
+</testsuite>
